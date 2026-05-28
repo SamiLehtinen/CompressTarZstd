@@ -147,7 +147,7 @@ You're using an older version. The current script archives `.` from inside the f
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE).
+CC0 - See [`LICENSE`](LICENSE).
 
 ---
 
